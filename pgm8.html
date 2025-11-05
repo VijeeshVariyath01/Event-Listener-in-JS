@@ -1,0 +1,38 @@
+<html>
+<head>
+  <title>JavaScript addEventListener</title>
+</head>
+<body>
+<center>
+  <h2>JavaScript addEventListener()</h2>
+  <button id="btn" style="color: blue;">Try it</button>
+
+  <p id="demo"></p>
+
+  <script>
+    var x = document.getElementById("btn");
+
+    x.addEventListener("mouseover", mouseOverFunction);
+    x.addEventListener("click", mouseClickFunction);
+    x.addEventListener("mouseout", mouseOutFunction);
+    x.addEventListener("dblclick", doubleClickFunction);
+
+    function mouseOverFunction() {
+      document.getElementById("demo").innerHTML += "Moused over!<br>";
+    }
+
+    function mouseClickFunction() {
+      document.getElementById("demo").innerHTML += "Clicked!<br>";
+    }
+
+    function mouseOutFunction() {
+      document.getElementById("demo").innerHTML += "Moused out!<br>";
+    }
+
+    function doubleClickFunction() {
+      document.getElementById("demo").innerHTML += "Double Clicked!<br>";
+    }
+  </script>
+</center>
+</body>
+</html>
